@@ -15,6 +15,6 @@ Based in the Netherlands 🇳🇱. I keep networks and systems running for a liv
 
 Digging into Minecraft internals, NMS and packet-level networking and sharpening my Java + React.
 
-##📬 Say hi
+## 📬 Say hi
 
-Discord @thebigtijn · tijn@outfoxed.dev
+- Discord `@thebigtijn` · tijn@outfoxed.dev

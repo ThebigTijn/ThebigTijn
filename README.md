@@ -17,4 +17,4 @@ Digging into Minecraft internals, NMS and packet-level networking and sharpening
 
 ## 📬 Say hi
 
-- Discord `@thebigtijn` · tijn@outfoxed.dev
+- Discord `@thebigtijn` · thebigtijn@outlook.com
